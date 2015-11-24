@@ -5,6 +5,7 @@ This version adds support for Neutron DVR while keeping all Contrail states from
 Things done by hand:
 
 1. Add br-ex to all network and compute nodes
-https://ask.openstack.org/en/question/24853/ovs-br-ex-confusion-and-neutron-network/
+ovs-vsctl add-br br-ex
 
 2. Connect it to the external network
+ovs-vsctl add-port br-ex INTERFACE_NAME
